@@ -348,9 +348,9 @@ Performed server upgrades, hardware replacement and preventive maintenance.
 
 <div class="contact">
 
-<p>📧 your@email.com</p>
+<p>📧 govarthanan13332@gmail.com</p>
 
-<p>📱 +965 XXXXXXXX</p>
+<p>📱 +965 66044277 </p>
 
 <p>📍 Kuwait</p>
 
